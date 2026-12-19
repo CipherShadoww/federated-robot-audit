@@ -1,0 +1,4 @@
+numpy>=2.0
+web3>=7,<8
+requests>=2.31
+pytest>=8
